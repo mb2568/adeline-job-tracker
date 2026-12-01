@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30",
+ "updated": "2026-12-01",
  "company_status": {},
  "jobs": [
   {
@@ -3232,6 +3232,58 @@
     }
    ],
    "cover_letter": "letters/Adeline_Bean_Cover_Letter_ECA_Power.pdf"
+  },
+  {
+   "id": "hra-advisors-analyst-tech-society-nyc",
+   "date_found": "2026-12-01",
+   "posted": "2026-11-25",
+   "section": "picks",
+   "company": "HR&A Advisors",
+   "role": "Analyst, Tech & Society",
+   "location": "New York, NY (hybrid, 3 days in office; DC, LA and Bay Area offices also possible)",
+   "salary": "$83,200–$98,571 + possible bonus",
+   "url": "https://hraadvisors.applytojob.com/apply/UidawXAPEQ/Analyst-Tech-Society",
+   "fit": 6,
+   "category": "Tech policy consulting (digital infrastructure, tech governance, public AI)",
+   "summary": "HR&A Advisors, an employee-owned firm that advises cities, states, universities and philanthropies, is hiring an Analyst for its new Tech & Society Studio. The Studio works on digital infrastructure, broadband and digital inclusion, tech governance and the public AI movement, with projects such as New York State's ConnectALL Office. Analysts do policy analysis, market research and program evaluation, write reports and client presentations, support community engagement and stakeholder interviews, help with proposals, and use AI tools to speed up research. They describe Analysts as early-career professionals with 2–4 years of experience. Hybrid, at least three days a week in the office. Posted Nov 25.",
+   "fit_rationale": "AI and technology governance is one of her allowed areas, and this is public-interest tech policy consulting in New York with solid pay. Her H&K policy research and briefings, her DeGette technology and consumer protection work, and her careful use of AI research tools all fit. Caveats: '2–4 years' is a stretch, some of the work is quantitative (economic and fiscal impact modeling), and it's consulting rather than government affairs. HR&A was on her tracker in November for a different analyst role.",
+   "contacts": [
+    {
+     "name": "Karen Chen",
+     "title": "Analyst, HR&A Advisors (New York)",
+     "linkedin": "https://linkedin.com/in/karen-k-chen",
+     "email": "unknown",
+     "note": "Joined HR&A in New York in 2026 and holds a Georgetown master's in Urban and Regional Planning. I couldn't confirm which studio she's in, but as a current HR&A analyst and Georgetown alum she's a natural person to ask what the analyst role is like.",
+     "georgetown_alum": true
+    }
+   ],
+   "cover_letter": "letters/Adeline_Bean_Cover_Letter_HRA_Advisors.pdf"
+  },
+  {
+   "id": "ny-oag-asset-research-analyst-6470-nyc",
+   "date_found": "2026-12-01",
+   "posted": "2026-11-18",
+   "section": "picks",
+   "company": "Office of the New York State Attorney General",
+   "role": "Research Analyst, AI Safety, Standards, Enforcement & Transparency (ASSET) Unit (Ref. 6470)",
+   "location": "New York, NY (28 Liberty St; up to 2 telecommuting days a week)",
+   "salary": "$75,539 ($71,389 + $4,150 location pay)",
+   "url": "https://ag.ny.gov/sites/default/files/2026-11/asset_nyc_ra_6470-web.pdf",
+   "fit": 8,
+   "category": "AI regulation / state government (enforcement and policy)",
+   "summary": "New York Attorney General Letitia James has created a new AI Safety, Standards, Enforcement, and Transparency (ASSET) Unit in the Economic Justice Division. It will enforce the RAISE Act (in effect Jan 1, 2027) and other AI laws and develop AI and technology policy proposals. The Research Analyst helps draft and proofread legislative proposals, regulations and public guidance, tracks state and federal AI regulation, does online research to build facts for investigations, drafts letters and subpoenas, turns large records into reports and presentations, and presents findings to the Unit Chief. A bachelor's degree is required, with familiarity with AI and tech policy from coursework or work; no set years of experience. The application needs a cover letter, resume, writing sample and three references, and is due Dec 11, 2026. Posted Nov 18.",
+   "fit_rationale": "My top pick of the two days: a truly entry-level AI regulation job on a brand-new enforcement and policy unit in New York, at $75.5k. It builds directly on her H&K and DeGette work tracking technology and consumer protection legislation, her law journal editing and citation checking (useful for drafting and proofreading), and her habit of checking AI output against sources. Caveats: some of the work is data-heavy investigative research, the salary is fixed at $75,539, and it needs a writing sample and references by Dec 11.",
+   "contacts": [
+    {
+     "name": "Cristy Phillips",
+     "title": "Chief, ASSET Unit, Office of the New York State Attorney General",
+     "linkedin": "https://linkedin.com/in/cristy-irvin-phillips-895049169",
+     "email": "unknown",
+     "note": "She leads the ASSET Unit (the analyst reports to the Unit Chief) and was previously Special Counsel in the Economic Justice Division. Not a Georgetown alum (NYU Law). Apply through the official portal first. A short note afterward is optional.",
+     "georgetown_alum": false
+    }
+   ],
+   "cover_letter": "letters/Adeline_Bean_Cover_Letter_NY_OAG.pdf"
   }
  ],
  "previously_sent_removed": [
