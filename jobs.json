@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07",
+  "updated": "2026-12-08",
   "company_status": {},
   "jobs": [
     {
@@ -3566,6 +3566,57 @@
         }
       ],
       "cover_letter": "letters/Adeline_Bean_Cover_Letter_Madison_Services_Group.pdf"
+    },
+    {
+      "id": "inclusive-abundance-government-affairs-associate-ai-dc-2026-12",
+      "date_found": "2026-12-08",
+      "posted": "2026-12-07",
+      "section": "picks",
+      "company": "Inclusive Abundance",
+      "role": "Government Affairs Associate, AI & Government Effectiveness",
+      "location": "Washington, DC (hybrid)",
+      "salary": "$80,000–$110,000",
+      "url": "https://www.inclusiveabundance.org/abundance-in-action/government-affairs-associate-ai-government-effectiveness",
+      "fit": 9,
+      "category": "Policy nonprofit (AI policy / government effectiveness; government affairs)",
+      "summary": "Inclusive Abundance is a nonpartisan nonprofit (a 501(c)(3) with an affiliated 501(c)(4)) building a community of policy experts, think tanks and advocacy groups around an abundance-focused agenda, meaning policy that makes the economy more productive and shared. This Government Affairs Associate would join the government affairs team, reporting to the Manager of Government Affairs, and focus on artificial intelligence and government effectiveness, including AI adoption in federal agencies and state capacity. The job tracks and analyzes federal legislation, hearings, markups, executive actions and think tank proposals; writes background memos, one-pagers, bill summaries, talking points and hearing materials; prepares briefing materials for meetings with congressional offices and federal agencies and takes notes and owns follow-up; helps maintain outreach records; and helps organize events and briefings. The posting says recent graduates are encouraged to apply, asks for 1–5 years of experience with internships, undergraduate research and fellowships counting, wants candidates who actually use AI tools, and says the interview includes a short writing test. Hybrid in DC. Applications are due Jan 4, 2027.",
+      "fit_rationale": "This is nearly a direct match. It's an entry-level government affairs job at a policy startup-style nonprofit in DC, with AI policy in the title, and it explicitly welcomes recent graduates and counts internships. Her DeGette Hill internship (hearings, markups, memos, agency casework) and her H&K legislative and regulatory monitoring are the core of the job, and her resume already lists Claude, ChatGPT and Copilot with source validation, which is what the posting asks for. The pay ($80k–$110k) is well above her floor. Caveats: there's a writing test, and the role leans toward AI and 'abundance' policy, so it helps to have a view on that agenda before applying.",
+      "contacts": [
+        {
+          "name": "Jackson Gode",
+          "title": "Government Affairs Manager, Inclusive Abundance (Washington, DC)",
+          "linkedin": "https://linkedin.com/in/jacksongode",
+          "email": "unknown",
+          "note": "Previously led government affairs on federal hiring and government effectiveness at the Partnership for Public Service and worked on GAO's Strategic Issues team, so his background is closest to this role's government effectiveness portfolio. The posting says the associate reports to a Manager of Government Affairs.",
+          "georgetown_alum": false
+        },
+        {
+          "name": "Marcel Akhame",
+          "title": "Government Affairs Manager (Energy, Infrastructure and Transportation), Inclusive Abundance",
+          "linkedin": "https://linkedin.com/in/marcelakhame",
+          "email": "unknown",
+          "note": "Another manager on the same team; previously at Bipartisan Policy Center and Breakthrough Energy. Useful for hearing how the team works day to day.",
+          "georgetown_alum": false
+        }
+      ],
+      "cover_letter": "letters/Adeline_Bean_Cover_Letter_Inclusive_Abundance.pdf"
+    },
+    {
+      "id": "aaf-technology-innovation-policy-analyst-dc-2026-12",
+      "date_found": "2026-12-08",
+      "posted": "2026-12-02",
+      "section": "picks",
+      "company": "American Action Forum",
+      "role": "Technology & Innovation Policy Analyst",
+      "location": "Washington, DC (in office)",
+      "salary": "$75,000–$95,000",
+      "url": "https://americanactionforum.applytojob.com/apply/uWWkaqglM0/Technology-Innovation-Policy-Analyst",
+      "fit": 7,
+      "category": "Think tank (technology, telecom and data privacy policy research)",
+      "summary": "The American Action Forum (AAF) is a center-right policy think tank in Washington, DC. This Technology & Innovation Policy Analyst would work with the Director of Technology & Innovation Policy and other AAF researchers on original research and analysis of technology, telecom, data privacy and related policy proposals, legislative initiatives and enacted laws. The analyst writes concise research papers, contributes data analysis to larger products, and supports the director with timely analysis and background memos. The posting lists no years of experience; it asks for a degree in economics, public policy, political science or a related field, statistics coursework preferred, broad working knowledge of tech and telecom issues, strong research skills (SAS, STATA, R or government databases are useful but not essential), and an interest in a think tank that favors smaller government. It's an in-office job in DC. Applications want a cover letter, resume and writing sample.",
+      "fit_rationale": "It's an entry-level policy research role in her target city, at a pay level ($75k–$95k) that clears her floor, with no experience requirement, and tech policy ties directly to the technology legislation she researched for Rep. DeGette and the emerging-technology policy work at H&K. Caveats: it's a research and data-analysis job more than a government affairs one, it leans quantitative (she has Econ coursework but no stats packages on her resume), AAF is a center-right think tank (she worked for a Democratic member, though the posting asks only for interest in the think tank's approach), and it's fully in-office. She'll need a writing sample. ",
+      "contacts": [],
+      "cover_letter": "letters/Adeline_Bean_Cover_Letter_American_Action_Forum_Tech_Policy.pdf"
     }
   ],
   "previously_sent_removed": [
