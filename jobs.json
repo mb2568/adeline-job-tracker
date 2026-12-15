@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14",
+ "updated": "2026-12-15",
  "company_status": {},
  "jobs": [
   {
@@ -3686,6 +3686,49 @@
     }
    ],
    "cover_letter": "letters/Adeline_Bean_Cover_Letter_Ervin_Graves.pdf"
+  },
+  {
+   "id": "advanced-energy-united-policy-associate-dmee-remote-2026-12",
+   "date_found": "2026-12-15",
+   "posted": "2026-12-05",
+   "section": "picks",
+   "company": "Advanced Energy United",
+   "role": "Policy Associate (Central, Decision-maker Education and Engagement)",
+   "location": "Remote (US)",
+   "salary": "Starting at $64,000",
+   "url": "https://ats.rippling.com/advanced-energy-united-career-opportunities/jobs/68874c5f-cba5-450a-bdb5-af60090d7816",
+   "fit": 8,
+   "category": "Energy policy trade association (clean energy / advanced energy)",
+   "summary": "Advanced Energy United is a national trade association for advanced energy and transportation businesses that advocates before state and federal decision-makers and energy-market regulators. This entry-level Policy Associate supports priority projects, plans and runs decision-maker meetings and stakeholder convenings, tracks and summarizes regulatory policy developments around the country, and researches energy and regulatory topics for educational sessions. It requires a bachelor's degree and 0 to 3 years of experience, is fully remote with up to 25% travel, and has a January/February start. Pay starts at $64,000.",
+   "fit_rationale": "Direct match to her priority area (energy policy and regulatory tracking), and the duties mirror her Holland & Knight monitoring and briefing work and her DeGette energy/environment research. Caveats: the starting salary ($64k) is below her $75k floor, it is a trade association rather than a startup, and the posting asks for some travel.",
+   "contacts": [
+    {
+     "name": "Audrey Thacker",
+     "title": "Policy Associate, Advanced Energy United (Decision-maker Education and Engagement)",
+     "linkedin": "https://linkedin.com/in/audrey-thacker",
+     "email": "unknown",
+     "note": "Georgetown M.S. in Environment and Sustainability Management; she is on the team this role would join, so she can describe day-to-day work.",
+     "georgetown_alum": true
+    }
+   ],
+   "cover_letter": "letters/Adeline_Bean_Cover_Letter_Advanced_Energy_United.pdf"
+  },
+  {
+   "id": "aei-research-assistant-technology-policy-dc-2026-12",
+   "date_found": "2026-12-15",
+   "posted": "2026-12-04",
+   "section": "picks",
+   "company": "American Enterprise Institute",
+   "role": "Research Assistant, Technology Policy Studies",
+   "location": "Washington, DC (in person)",
+   "salary": "$50,000–$54,000",
+   "url": "https://careers-aei.icims.com/jobs/2833/research-assistant%2c-technology-policy-studies/job",
+   "fit": 6,
+   "category": "Think tank (technology and AI policy)",
+   "summary": "AEI's Center for Technology, Science, and Energy is hiring a full-time, in-person Research Assistant to support Senior Fellow Will Rinehart and nonresident fellows on technology policy (innovation, competition, security, AI and the digital economy). The job combines research and editorial support for blogs, testimony and papers, daily surfacing of tech policy news, producing a newsletter and the Explain to Shane podcast, and event support. Requires a bachelor's degree and 0 to 2 years of experience; the listing runs through January 4, 2027, and applications need a resume, cover letter, transcript and a 500-word writing sample (AEI prohibits AI-generated application materials).",
+   "fit_rationale": "A true entry-level technology-policy role that fits her policy research and writing at Holland & Knight and DeGette's office, with a strong DC think-tank brand. Caveats: pay ($50k–$54k) is well under her $75k floor, it is research and communications rather than government affairs, and the application requires a writing sample she will need to write herself.",
+   "contacts": [],
+   "cover_letter": "letters/Adeline_Bean_Cover_Letter_AEI.pdf"
   }
  ],
  "previously_sent_removed": [
