@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15",
+ "updated": "2026-12-16",
  "company_status": {},
  "jobs": [
   {
@@ -3729,6 +3729,75 @@
    "fit_rationale": "A true entry-level technology-policy role that fits her policy research and writing at Holland & Knight and DeGette's office, with a strong DC think-tank brand. Caveats: pay ($50k–$54k) is well under her $75k floor, it is research and communications rather than government affairs, and the application requires a writing sample she will need to write herself.",
    "contacts": [],
    "cover_letter": "letters/Adeline_Bean_Cover_Letter_AEI.pdf"
+  },
+  {
+   "id": "salesforce-analyst-federal-affairs-dc-2026-12",
+   "date_found": "2026-12-16",
+   "posted": "2026-12-16",
+   "section": "picks",
+   "company": "Salesforce",
+   "role": "Analyst, Federal Affairs",
+   "location": "Washington, DC",
+   "salary": "$75,000–$113,500",
+   "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/District-of-Columbia---Washington/Analyst--Federal-Affairs_JR370159",
+   "fit": 7,
+   "category": "Corporate federal government affairs (tech / AI policy)",
+   "summary": "Salesforce's Federal Government Affairs team is hiring an entry-level Analyst (CL-6) to be the operational engine of the team. The role runs the operations of Salesforce's Political Action Committee (PAC) in line with FEC rules, manages the Federal Team's budget (consultants, trade associations, sponsorships, events), includes limited scheduling, and supports the Vice President of Federal Government Affairs and the SVP of Government and Global Affairs. It also includes research on legislative, regulatory and policy issues relevant to Salesforce, such as AI regulation, government technology modernization and data privacy, and support tracking legislation, preparing for hearings and developing advocacy strategies. Salesforce calls it \"intentionally designed as a stepping stone\" toward a more senior Congressional, Public Affairs or Executive Branch role, and asks for an organized professional \"with a strong desire to learn and grow in the Government Affairs space\" rather than a set number of years.",
+   "fit_rationale": "A true entry-level government affairs role at a major tech company, posted today, paying at or above her $75k floor, with policy research on AI regulation and data privacy and a stated path into congressional and executive branch advocacy. Her Holland & Knight tracker, briefing and confidential-information work and her DeGette Hill experience fit the operational and research duties. Caveats: the core of the job is PAC administration, budgeting and some scheduling rather than policy analysis, and the posting asks for a demonstrated interest in PAC operations and budgeting, which she would need to show.",
+   "contacts": [],
+   "cover_letter": "letters/Adeline_Bean_Cover_Letter_Salesforce.pdf"
+  },
+  {
+   "id": "aip-policy-innovation-fellowship-2027-2028-dc-2026-12",
+   "date_found": "2026-12-16",
+   "posted": "2026-12-09",
+   "section": "picks",
+   "company": "American Innovation Project (AIP)",
+   "role": "2027–2028 Policy Innovation Fellow",
+   "location": "Washington, DC (congressional office placements)",
+   "salary": "Not listed (\"competitive salary\" plus relocation support)",
+   "url": "https://www.americaninnovationproject.org/post/aip-policy-innovation-fellowship-applications-open-for-2027-2028-cohort",
+   "fit": 8,
+   "category": "Tech policy fellowship with year-long congressional placement (AI, crypto, defense tech)",
+   "summary": "AIP is a nonpartisan nonprofit that educates policymakers on emerging technologies. Its Policy Innovation Fellowship is open to recent graduates and Spring 2027 graduates: fellows complete a multi-week virtual curriculum on crypto, AI, prediction markets, biotech and defense tech starting January 26, 2027, then serve year-long placements as congressional staff from June 7, 2027 through June 30, 2028. AIP says fellows receive a competitive salary, relocation support and full program funding. Applications are open through January 8, 2027, and need a resume and transcript, two letters of recommendation, a 750-word personal statement and a 300-word technical explainer; finalists do a timed policy memo and case interview in January 2027. Applications opened December 9, 2026, per AIP's announcement.",
+   "fit_rationale": "Built specifically for Spring 2027 graduates, squarely at the intersection of technology policy and Congress, and it touches defense tech alongside AI and crypto. Her Hill internship with Rep. DeGette (defense, technology and energy research, hearings and markups) and her Holland & Knight national security and defense tracking are a direct match. Caveats: it is a fellowship rather than a permanent job, salary is not listed, the virtual curriculum starts January 26, 2027 while she is still in her final semester, and the application requires two recommendations, essays and a transcript.",
+   "contacts": [
+    {
+     "name": "Allie Page",
+     "title": "Executive Director, American Innovation Project",
+     "linkedin": "https://www.linkedin.com/in/allie-page-nelson-7256a911b/",
+     "email": "unknown",
+     "note": "AIP's Executive Director, quoted in the December 9, 2026 announcement opening the 2027-2028 cohort; she leads the fellowship program. Not identified as a Georgetown alum.",
+     "georgetown_alum": false
+    }
+   ],
+   "cover_letter": "letters/Adeline_Bean_Cover_Letter_AIP.pdf"
+  },
+  {
+   "id": "yale-tobin-policy-research-associate-hcal-remote-2026-12",
+   "date_found": "2026-12-16",
+   "posted": "2026-12-15",
+   "section": "picks",
+   "company": "Yale University (Tobin Center for Economic Policy)",
+   "role": "Policy Research Associate, Health Care Affordability Lab",
+   "location": "Remote (occasional travel to New Haven and Washington, DC)",
+   "salary": "$68,000–$120,500",
+   "url": "https://careers.yale.edu/us/en/job/140326WD/Policy-Research-Associate",
+   "fit": 6,
+   "category": "Policy research and policy engagement (health care policy)",
+   "summary": "Yale's Tobin Center for Economic Policy is hiring a Policy Research Associate for its Health Care Affordability Lab (HCAL), led by Professor Zack Cooper. The associate supports the Lab's research translation and policy engagement, including the 1% Steps for Health Care Reform Project and the Just the Facts brief series: background research and literature reviews, drafting policy briefs and memos, federal and state legislative and regulatory monitoring, summarizing proposals, preparing principals for meetings with policymakers (briefing memos, talking points), and supporting convenings. It asks for a bachelor's degree in economics, public policy or a related field and at least one year of relevant experience, with internships or fellowships counting, plus a demonstrated interest in health policy. The position is remote and fixed-term. The Tobin Center posted it December 11, 2026, and Yale's careers site lists December 15, 2026.",
+   "fit_rationale": "An entry-level policy role where internships count toward the experience requirement, and the duties (legislative and regulatory monitoring, briefing memos, talking points, policy briefs) closely match her Holland & Knight and DeGette work. Remote work and a range that reaches well above $75k are pluses. Caveats: the range starts at $68k, below her $75k floor; it is health care policy rather than government affairs, energy or defense; it asks for demonstrated interest in health policy and familiarity with Medicare, Medicaid and private insurance; and it is a fixed-term appointment.",
+   "contacts": [
+    {
+     "name": "Christina Ramsay",
+     "title": "Director of Policy Engagement and Analytics, Health Care Affordability Lab, Tobin Center",
+     "linkedin": "unknown",
+     "email": "unknown",
+     "note": "One of the two people the posting says the associate will work with; former legislative assistant to Sen. Chris Van Hollen on health issues. Not identified as a Georgetown alum.",
+     "georgetown_alum": false
+    }
+   ],
+   "cover_letter": "letters/Adeline_Bean_Cover_Letter_Yale_Tobin_Center.pdf"
   }
  ],
  "previously_sent_removed": [
