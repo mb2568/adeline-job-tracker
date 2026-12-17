@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16",
+ "updated": "2026-12-17",
  "company_status": {},
  "jobs": [
   {
@@ -3798,6 +3798,74 @@
     }
    ],
    "cover_letter": "letters/Adeline_Bean_Cover_Letter_Yale_Tobin_Center.pdf"
+  },
+  {
+   "id": "senate-budget-committee-research-staff-assistant-dc-2026-12",
+   "date_found": "2026-12-17",
+   "posted": "2026-12-11",
+   "section": "picks",
+   "company": "Senate Budget Committee (Democratic Staff)",
+   "role": "Research/Staff Assistant",
+   "location": "Washington, DC",
+   "salary": "Not listed",
+   "url": "https://careers.employment.senate.gov/job/research-staff-assistant-washington-district-of-columbia-1468",
+   "fit": 7,
+   "category": "Congressional committee staff (budget, fiscal and economic policy)",
+   "summary": "The incoming Democratic Chair of the Senate Budget Committee, Sen. Tim Kaine (elected chair Dec 16, 2026), is hiring a Research/Staff Assistant. The role combines administrative support with substantive contributions to the Committee's policy and oversight work; research assignments might include researching and writing a memo on a policy issue, compiling data or information into spreadsheets, and attending briefings and writing summary memos. It asks for an interest in federal fiscal and economic policy and strong writing, organizational and analytical skills, with no years of experience listed. Apply by sending a resume and cover letter to Kaine_Jobs@kaine.senate.gov with \"Research Assistant\" in the subject line. The Senate Employment Office lists it as posted Dec 11, 2026, open through Jan 12, 2027.",
+   "fit_rationale": "A true entry-level role inside Congress with real policy research and memo writing, building directly on her DeGette internship (policy memos, hearings and markups) and her Holland & Knight memo and briefing work. The new chair's team is staffing up now. Caveats: salary is not listed, part of the job is administrative, and it is a partisan (Democratic) committee staff.",
+   "contacts": [],
+   "cover_letter": "letters/Adeline_Bean_Cover_Letter_Senate_Budget_Committee.pdf"
+  },
+  {
+   "id": "xcel-energy-policy-regulatory-administrator-denver-2026-12",
+   "date_found": "2026-12-17",
+   "posted": "2026-12-10",
+   "section": "picks",
+   "company": "Xcel Energy",
+   "role": "Policy Regulatory Administrator",
+   "location": "Denver, CO (hybrid)",
+   "salary": "$73,700–$104,633",
+   "url": "https://jobs.xcelenergy.com/policy-regulatory-administrator/job/E9D261F948E03DA2E8A555264D3C7C87",
+   "fit": 7,
+   "category": "Utility regulatory affairs (energy policy)",
+   "summary": "Xcel Energy, which serves Colorado and seven other states, is hiring a Policy Regulatory Administrator in Denver. The posting describes the role as learning the economic and regulatory theory behind energy policies to eventually become a company subject matter expert. Duties include understanding how legislative and regulatory agency initiatives affect Xcel's processes and tariffs, preparing summaries of regulatory activities and position papers, interpreting tariffs and commission rules, tracking compliance requirements and making compliance filings, preparing tariffs, advice letters and reports for regulators, and handling formal customer complaints filed with regulators. It asks for a BA/BS in regulatory policy, business, English or a related field and says a minimum of three years' experience in a similar role is preferred. Deadline to apply: Dec 26, 2026.",
+   "fit_rationale": "An energy regulatory role in Denver, one of her priority areas and cities, framed as a role you learn into. Her Holland & Knight legislative and regulatory monitoring, DeGette energy and environment research, and economics coursework fit. Caveats: three years' experience is preferred, so it is a stretch; the range starts at $73,700, just under her $75k floor; and part of the job is compliance administration and customer-complaint handling.",
+   "contacts": [],
+   "cover_letter": "letters/Adeline_Bean_Cover_Letter_Xcel_Energy.pdf"
+  },
+  {
+   "id": "yale-government-relations-associate-dc-2026-12",
+   "date_found": "2026-12-17",
+   "posted": "2026-12-10",
+   "section": "picks",
+   "company": "Yale University (Office of Federal and State Relations)",
+   "role": "Government Relations Associate",
+   "location": "Washington, DC (occasional travel to Connecticut)",
+   "salary": "$68,000–$120,500",
+   "url": "https://careers.yale.edu/us/en/job/140256WD/Government-Relations-Associate",
+   "fit": 6,
+   "category": "Higher education government affairs (federal and state relations)",
+   "summary": "Yale's Office of Federal and State Relations is hiring a Government Relations Associate based in Washington, DC. The associate supports the Associate Vice President for Federal and State Relations, the Director of Federal Relations and the Associate Director of State Relations by doing background research on pending federal and state policy issues, drafting policy briefs, and creating handouts and materials for advocacy. The role also helps develop a strategy to identify federal research funding opportunities, monitors a specific set of policy issues and helps shape advocacy strategy, and works with peer institutions and higher education associations. It requires a bachelor's degree and three years of related work experience or an equivalent combination of education and experience. Yale job ID 140256WD, posted Dec 10, 2026.",
+   "fit_rationale": "A DC government relations role built around policy research, briefs and advocacy materials, matching her Holland & Knight monitoring and briefing work and her state-bill tracking at NEFE. The range reaches well above $75k. Caveats: it asks for three years or an equivalent combination, so it is a stretch; the range starts at $68k; and it is higher education policy rather than energy or defense. Different office from the Yale Tobin Center pick sent Dec 16.",
+   "contacts": [
+    {
+     "name": "Sarah Shapiro",
+     "title": "Director of Federal Relations, Yale University",
+     "linkedin": "unknown",
+     "email": "sarah.h.shapiro@yale.edu",
+     "note": "One of the people the posting says the associate supports; formerly advised Sen. Gary Peters on education and health care and was a House Legislative Director. Listed with email on Yale's Office of Federal and State Relations page. Not identified as a Georgetown alum.",
+     "georgetown_alum": false
+    },
+    {
+     "name": "Richard (Rich) Jacob",
+     "title": "Associate Vice President for Federal and State Relations, Yale University",
+     "linkedin": "unknown",
+     "email": "richard.jacob@yale.edu",
+     "note": "Leads the office; at Yale since 1995, previously at Stanford and the White House Office of Management and Budget. Listed with email on Yale's Office of Federal and State Relations page. Not identified as a Georgetown alum.",
+     "georgetown_alum": false
+    }
+   ],
+   "cover_letter": "letters/Adeline_Bean_Cover_Letter_Yale_Government_Relations.pdf"
   }
  ],
  "previously_sent_removed": [
