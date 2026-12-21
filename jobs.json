@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18",
+ "updated": "2026-12-21",
  "company_status": {},
  "jobs": [
   {
@@ -3934,6 +3934,57 @@
    "fit_rationale": "A true entry-level Hill role with policy memo writing on economic issues and no experience requirement listed. Her DeGette constituent casework, policy memos, and Holland & Knight research memos fit the writing focus, and her economics coursework fits the portfolio. Caveats: salary is not listed; much of the job is constituent correspondence; the office is confidential and partisan (Democratic); and it is the second Senate office pick in two days.",
    "contacts": [],
    "cover_letter": "letters/Adeline_Bean_Cover_Letter_Senate_Legislative_Correspondent.pdf"
+  },
+  {
+   "id": "senate-new-england-democratic-legislative-correspondent-dc-2026-12",
+   "date_found": "2026-12-21",
+   "posted": "2026-12-21",
+   "section": "picks",
+   "company": "New England Democratic U.S. Senator (confidential)",
+   "role": "Legislative Correspondent",
+   "location": "Washington, DC",
+   "salary": "Not listed",
+   "url": "https://careers.employment.senate.gov/job/legislative-correspondent-washington-district-of-columbia-1506",
+   "fit": 6,
+   "category": "Congressional office staff (constituent correspondence and legislative support)",
+   "summary": "A New England Democratic Senator's office is hiring a Legislative Correspondent to work on a range of issue areas. Responsibilities include writing constituent response letters and meeting with constituents, as well as assisting senior policy staffers on legislative and oversight projects and other work as it comes up. Qualified candidates will have excellent writing and communication skills, strong organizational and research capabilities, and an interest in and ability to work across the aisle. New England connections a plus. No years of experience are listed. Salary not listed. The Senate Employment Office JSON-LD lists datePosted Dec 21, 2026 and validThrough Jan 5, 2027. Apply by emailing a resume to NewEnglandDemSenator@gmail.com with the subject line 'LC resume' by the end of Monday, January 4th. This is a different posting from the Dec 18 pick, Legislative Correspondent (Economic Policy), job 1480.",
+   "fit_rationale": "A true entry-level Hill role posted Dec 21, combining constituent correspondence with support for senior policy staff on legislative and oversight projects, and no experience requirement listed. Her DeGette constituent casework and policy memos and her Holland & Knight research memos fit the writing and research focus. Caveats: salary is not listed; much of the job is constituent correspondence; the office is confidential and partisan (Democratic); and it is another Senate Legislative Correspondent pick after Dec 18, though a different posting.",
+   "contacts": [],
+   "cover_letter": "letters/Adeline_Bean_Cover_Letter_Senate_New_England_Democratic_Senator.pdf"
+  },
+  {
+   "id": "feedingamerica-specialist-government-affairs-dc-2026-12",
+   "date_found": "2026-12-21",
+   "posted": "2026-12-18",
+   "section": "picks",
+   "company": "Feeding America",
+   "role": "Specialist, Government Affairs (Washington DC/Hybrid)",
+   "location": "Washington, DC (hybrid)",
+   "salary": "$90,515–$99,000",
+   "url": "https://jobs.jobvite.com/feedingamerica/job/oucfBfwg",
+   "fit": 8,
+   "category": "Nonprofit government relations (hunger and nutrition policy)",
+   "summary": "Feeding America, the nation's largest hunger-relief charity, is hiring a Specialist, Government Affairs to support its government affairs lobbying efforts. The specialist develops resources for lawmakers used by the Government Relations team, network members, leadership and policymakers, with a focus on SNAP, TEFAP and other commodities, Food is Medicine, and child nutrition; establishes a process for regular reports on Hill engagement in Quorum; supports appropriations work, authorizing campaigns and network fly-ins; monitors federal policies and legislation; attends hearings and markups and writes report outs; and drafts newsletter articles and slides. Requires strong writing and research skills and basic familiarity with Capitol Hill and the legislative process; no years of experience are stated. Hybrid, in the DC office an average of 2 days a week. Salary range $90,515-$99,000 based on experience. Jobvite JSON-LD lists datePosted Dec 18, 2026, and the posting is still on Feeding America's current openings list. Different from the Nov 16 pick Specialist, Policy (Jobvite oDx4Afwy).",
+   "fit_rationale": "A government affairs role in DC posted Dec 18 that pays well above her $75k floor and asks only for basic familiarity with Capitol Hill, so it is genuinely entry level. Her Holland & Knight monitoring of hearings, markups and legislation and her DeGette hearings and policy memo work match the resource development, hearing report outs and newsletter writing, and her Justice and Peace studies connect to Feeding America's mission. Caveats: Feeding America was suggested on Nov 16 for a different role (Specialist, Policy), so this is the same organization but a new opening; the work supports the lobbying team with resources and tracking rather than leading advocacy.",
+   "contacts": [],
+   "cover_letter": "letters/Adeline_Bean_Cover_Letter_Feeding_America_Government_Affairs.pdf"
+  },
+  {
+   "id": "afpi-government-affairs-coordinator-dc-2026-12",
+   "date_found": "2026-12-21",
+   "posted": "2026-12-16",
+   "section": "picks",
+   "company": "America First Policy Institute (AFPI)",
+   "role": "Government Affairs Coordinator",
+   "location": "Washington, DC (in office five days a week)",
+   "salary": "Not listed (commensurate with experience)",
+   "url": "https://americafirstpolicy.com/careers/government-affairs-coordinator-2/",
+   "fit": 7,
+   "category": "Policy institute government affairs",
+   "summary": "The America First Policy Institute is hiring a Government Affairs Coordinator to keep its engagement with Capitol Hill organized and on time: setting up meetings with Member offices, tracking hearings, markups and priority legislation, preparing materials, and supporting Hill meetings with Members, committees and the administration. AFPI describes it as an entry to mid-level, early-career role, requiring 1-3 years in government affairs, a Congressional office, a committee, an agency, campaign work or a policy organization, and states that internships count. Hill staffer or intern experience is preferred. Washington, DC, in office five days a week. Salary commensurate with experience. The careers page lists Posted December 16, 2026 (datePublished 2026-12-16). Apply with a cover letter, resume, salary requirement, writing samples and references.",
+   "fit_rationale": "An early-career government affairs coordinator role in DC posted Dec 16, built around Hill meeting scheduling, hearing and markup tracking, a legislation tracker and briefing materials, matching her DeGette hearings and memo work and her Holland & Knight tracker and monitoring work. Internships count toward the 1-3 years, so her internships make her eligible. Caveats: salary is not listed; in office five days a week; AFPI is a conservative, America First-aligned policy organization, a partisan workplace even though the posting calls it non-partisan.",
+   "contacts": [],
+   "cover_letter": "letters/Adeline_Bean_Cover_Letter_America_First_Policy_Institute.pdf"
   }
  ],
  "previously_sent_removed": [
